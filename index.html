@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>โรงเรียนเฉลิมพระเกียรติกรมหลวงนราธิวาสราชนครินร์ บางปอประชารักษ์</title>
+  <style>
+    :root{
+      --bg:#F7EDF7; /* very light purple */
+      --accent:#8B3F6D; /* ม่วงเม็ดมะปราง */
+      --accent-dark:#6A2A52;
+      --text:#2b2b2b;
+      --card:#ffffff;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: "Noto Sans Thai", "Sarabun", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,var(--bg), #fff);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+    }
+    header{
+      background: linear-gradient(90deg,var(--accent) 0%, var(--accent-dark) 100%);
+      color:white;
+      padding:36px 16px;
+      text-align:center;
+    }
+    header h1{margin:0;font-size:1.6rem}
+    header p{margin:6px 0 0;font-size:1rem;opacity:0.95}
+    main{max-width:980px;margin:28px auto;padding:16px}
+    .welcome-card{
+      background:var(--card);
+      border-radius:12px;
+      padding:28px;
+      box-shadow:0 8px 30px rgba(107,68,96,0.08);
+      text-align:center;
+    }
+    .welcome-card h2{color:var(--accent);font-size:2rem;margin:0 0 8px}
+    .welcome-card p{font-size:1.125rem;margin:0 0 18px}
+    .btn{
+      display:inline-block;padding:12px 20px;border-radius:10px;background:linear-gradient(180deg,var(--accent),var(--accent-dark));
+      color:white;text-decoration:none;font-weight:600;box-shadow:0 6px 18px rgba(107,68,96,0.18);
+    }
+    .footer{margin-top:22px;text-align:center;color:#666;font-size:0.95rem}
+    @media (min-width:720px){
+      header{padding:48px 24px}
+      header h1{font-size:2rem}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>โรงเรียนเฉลิมพระเกียรติกรมหลวงนราธิวาสราชนครินร์ บางปอประชารักษ์</h1>
+    <p>ยินดีต้อนรับสู่เว็บไซต์ของโรงเรียน</p>
+  </header>
+
+  <main>
+    <section class="welcome-card">
+      <h2>ยินดีต้อนรับ</h2>
+      <p>ยินดีต้อนรับผู้ปกครอง นักเรียน และผู้เยี่ยมชมทุกท่าน พบกับข่าวสาร กิจกรรม และข้อมูลของโรงเรียนได้ที่นี่</p>
+
+      <a class="btn" href="online-supervision.html">เข้าสู่ระบบนิเทศออนไลน์</a>
+
+      <div class="footer">
+        <p>ธีมสี: ม่วงเม็ดมะปราง • ติดต่อโรงเรียน: โทร. 0x-xxx-xxxx</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
